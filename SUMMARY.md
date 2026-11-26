@@ -21,6 +21,10 @@
 
 * [Advent of Cyber 2025](thm-rooms/advent-of-cyber-2025/README.md)
   * [Have you SIEM?](thm-rooms/advent-of-cyber-2025/have-you-siem.md)
+* [Advent of Cyber 2026](thm-rooms/advent-of-cyber-2026/README.md)
+  * [Day 1 -](thm-rooms/advent-of-cyber-2026/day-1.md)
+  * [Day 2](thm-rooms/advent-of-cyber-2026/day-2.md)
+  * [Day 3](thm-rooms/advent-of-cyber-2026/day-3.md)
 
 ## 🚩 CTF's
 
@@ -57,9 +61,9 @@
   * [Pwn](ctfs/cyberapocalipse-2025/pwn.md)
 * [Cyberapocalipse 2024](ctfs/cyberapocalipse-2024.md)
 
-## 🏫 VUTP
+## 🎲 MISC
 
-* [All](vutp/all.md)
-* [Linux Forensics](vutp/linux-forensics.md)
-* [Forensic Labs 1](vutp/forensic-labs-1.md)
-* [Forensic Labs 2](vutp/forensic-labs-2.md)
+* [Linux Forensics](misc/linux-forensics.md)
+* [Advent of Code 2026](misc/advent-of-code-2026/README.md)
+  * [Day 1 -](misc/advent-of-code-2026/day-1.md)
+  * [Day 2 -](misc/advent-of-code-2026/day-2.md)
