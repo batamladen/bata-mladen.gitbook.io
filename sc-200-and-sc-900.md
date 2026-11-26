@@ -15,7 +15,7 @@ When finishing the SC-900 path decided i might as well try to get the cert and b
 
 Op, corporate flex:
 
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
 
 

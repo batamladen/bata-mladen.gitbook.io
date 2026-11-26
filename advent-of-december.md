@@ -1,5 +1,34 @@
 ---
 hidden: true
+cover:
+  light: .gitbook/assets/Minimalist ASCII Tree on Black.png
+  dark: .gitbook/assets/Minimalist ASCII Tree on Black.png
+coverY: 17.99925925925927
+coverHeight: 304
+layout:
+  width: default
+  cover:
+    visible: true
+    size: full
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Advent of December
