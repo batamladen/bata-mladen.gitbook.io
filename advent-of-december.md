@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Advent of December
 
 _Yo, December's here, the cold's on the block,_\
@@ -12,13 +16,13 @@ _Frozen fingers typing, still I'm running free._
 
 
 
-I didnt know how to open the blog so i prompted Cloude to write a lil rime bcs i dont have my own thoughts.
+I didn't know how to open the blog so i prompted Cloude to write a lil rime bcs i dont have my own thoughts.
 
-Anyways december is the month for learning in bits every day and ingoring other responsabilities.
+Anyways December is the month for learning in bits every day and ingoring other responsabilities.
 
-Advent of Code is a free coding puzzle that runs every December, with a new challenge each day until Christmas. You can use any language you like, and it's a fun way to learn, practice, or just solve something tricky with your morning coffee.&#x20;
+[<mark style="color:$primary;">Advent of Code</mark>](https://adventofcode.com/2026) is a free coding puzzle that runs every December, with a new challenge each day until Christmas. You can use any language you like, and it's a fun way to learn, practice, or just solve something tricky with your morning coffee.&#x20;
 
-Advent of Cyber by THM is a fun biginner friendly ctf-like event where every day we get a piece of the story that leads us to the finish. Nothing compared to my storytelling challs on WBM but ok...
+[<mark style="color:$primary;">Advent of Cyber</mark>](https://tryhackme.com/adventofcyber26) by [<mark style="color:$primary;">THM</mark>](https://tryhackme.com/dashboard) is a fun biginner friendly ctf-like event where every day we get a piece of the story that leads us to the finish. Nothing compared to my storytelling challs on WBM but ok...
 
 Enjoy December and happy learning.
 
