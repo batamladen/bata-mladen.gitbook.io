@@ -65,6 +65,7 @@
 
 * [Linux Forensics](misc/linux-forensics.md)
 * [Advent of Code 2026](misc/advent-of-code-2026/README.md)
-  * [Day 1 -](misc/advent-of-code-2026/day-1.md)
+  * [Day 1 - Dusty Shed](misc/advent-of-code-2026/day-1-dusty-shed.md)
   * [Day 2 - Fulminating Farmland](misc/advent-of-code-2026/day-2-fulminating-farmland.md)
   * [Day 3 - Foggy Forest](misc/advent-of-code-2026/day-3-foggy-forest.md)
+  * [Day 4 - Perilous Pier](misc/advent-of-code-2026/day-4-perilous-pier.md)
