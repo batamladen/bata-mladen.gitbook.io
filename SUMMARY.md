@@ -1,71 +1,43 @@
 # Table of contents
 
-* [Int](README.md)
+* [Intro](README.md)
 
-## 🗝️ CRYPTOPALS
+## 📚 BOOKS
 
-* [Set 1](cryptopals/set-1/README.md)
-  * [Hex to Base64](cryptopals/set-1/hex-to-base64.md)
-  * [Fixed XOR](cryptopals/set-1/fixed-xor.md)
+* [All Books](books/all-books.md)
+* [1984](books/1984.md)
+* [ABC Murder](books/abc-murder.md)
+* [A Nearly Normal Family](books/a-nearly-normal-family.md)
+* [Black Coffee](books/black-coffee.md)
+* [Bridgerton I: The Duke and I](books/bridgerton-i-the-duke-and-i.md)
+* [Derviš i Smrt](books/dervis-i-smrt.md)
+* [Hiding From The Internet](books/hiding-from-the-internet.md)
+* [Hamlet](books/hamlet.md)
+* [Ikigai](books/ikigai.md)
+* [Inferno](books/inferno.md)
+* [Lord of The Flyes](books/lord-of-the-flyes.md)
+* [Man Named Otto](books/man-named-otto.md)
+* [Picture of Dorian Gray](books/picture-of-dorian-gray.md)
+* [Pride & Prejudice](books/pride-and-prejudice.md)
+* [Surrounded by Idiots](books/surrounded-by-idiots.md)
+* [Stranac](books/stranac.md)
+* [Spiders Web](books/spiders-web.md)
+* [The Cafe on the Edge of the World](books/the-cafe-on-the-edge-of-the-world.md)
+* [The Tenant of Wildfell Hall](books/the-tenant-of-wildfell-hall.md)
+* [The Great Gatsby](books/the-great-gatsby.md)
+* [The Strange Case of Dr.Jekyll & Mr.Hyde](books/the-strange-case-of-dr.jekyll-and-mr.hyde.md)
+* [Wuthering Heights](books/wuthering-heights.md)
+* [Waiting for Godot](books/waiting-for-godot.md)
 
-## 🟩 HTB machines
+## 🎨 ART
 
-* [All](htb-machines/all.md)
-* [Bizness](htb-machines/bizness.md)
-
-## 🕵️ HTB Shelock
-
-* [Noxious](htb-shelock/noxious.md)
-
-## 🟥 THM Rooms
-
-* [Advent of Cyber 2025](thm-rooms/advent-of-cyber-2025/README.md)
-  * [Have you SIEM?](thm-rooms/advent-of-cyber-2025/have-you-siem.md)
-* [Advent of Cyber 2026](thm-rooms/advent-of-cyber-2026/README.md)
-  * [Day 1 -](thm-rooms/advent-of-cyber-2026/day-1.md)
-  * [Day 2](thm-rooms/advent-of-cyber-2026/day-2.md)
-  * [Day 3](thm-rooms/advent-of-cyber-2026/day-3.md)
-
-## 🚩 CTF's
-
-* [Google Cold Room](ctfs/google-cold-room.md)
-* [ApoorvCTF 2026](ctfs/apoorvctf-2026/README.md)
-  * [Crypto - Cable's Temporal Loop](ctfs/apoorvctf-2026/crypto-cables-temporal-loop.md)
-  * [OSINT - Utopia 1](ctfs/apoorvctf-2026/osint-utopia-1.md)
-* [EHAX CTF 2026](ctfs/ehax-ctf-2026/README.md)
-  * [power leak](ctfs/ehax-ctf-2026/power-leak.md)
-  * [let-the-penguin-live](ctfs/ehax-ctf-2026/let-the-penguin-live.md)
-* [BITSCTF 2026](ctfs/bitsctf-2026/README.md)
-  * [Forensics - save me from this hell](ctfs/bitsctf-2026/forensics-save-me-from-this-hell.md)
-* [0xFUN CTF 2026](ctfs/0xfun-ctf-2026/README.md)
-  * [Crypto - The Slot Whisperer](ctfs/0xfun-ctf-2026/crypto-the-slot-whisperer.md)
-  * [Crypto - Leonine Misbegotten](ctfs/0xfun-ctf-2026/crypto-leonine-misbegotten.md)
-* [Pascal CTF 2026](ctfs/pascal-ctf-2026/README.md)
-  * [Crypto - XorD](ctfs/pascal-ctf-2026/crypto-xord.md)
-  * [Crypto - Ice Creamer](ctfs/pascal-ctf-2026/crypto-ice-creamer.md)
-* [HeroCTF v7](ctfs/heroctf-v7/README.md)
-  * [Forensics/ Operation Pensieve Breach - 1](ctfs/heroctf-v7/forensics-operation-pensieve-breach-1.md)
-* [Patriot CTF 2025](ctfs/patriot-ctf-2025.md)
-  * [OSINT/Where's Legally Distinct Waldo Four](osint-wheres-legally-distinct-waldo-four.md)
-  * [OSINT/Waldo's Night Out](ctfs/patriot-ctf-2025/osint-waldos-night-out.md)
-* [Holmes CTF 2025](ctfs/holmes-ctf-2025/README.md)
-  * [The\_Watchman's\_Residue](ctfs/holmes-ctf-2025/the_watchmans_residue.md)
-* [Cyberapocalipse 2025](ctfs/cyberapocalipse-2025/README.md)
-  * [Blockchain](ctfs/cyberapocalipse-2025/blockchain.md)
-  * [Web](ctfs/cyberapocalipse-2025/web/README.md)
-    * [Whispers Of The Eldorian](ctfs/cyberapocalipse-2025/web/whispers-of-the-eldorian.md)
-  * [OSINT](ctfs/cyberapocalipse-2025/osint.md)
-  * [Coding](ctfs/cyberapocalipse-2025/coding/README.md)
-    * [Summoners Incantation](ctfs/cyberapocalipse-2025/coding/summoners-incantation.md)
-  * [Forensics](ctfs/cyberapocalipse-2025/forensics.md)
-  * [Pwn](ctfs/cyberapocalipse-2025/pwn.md)
-* [Cyberapocalipse 2024](ctfs/cyberapocalipse-2024.md)
-
-## 🎲 MISC
-
-* [Linux Forensics](misc/linux-forensics.md)
-* [Advent of Code 2026](misc/advent-of-code-2026/README.md)
-  * [Day 1 - Dusty Shed](misc/advent-of-code-2026/day-1-dusty-shed.md)
-  * [Day 2 - Fulminating Farmland](misc/advent-of-code-2026/day-2-fulminating-farmland.md)
-  * [Day 3 - Foggy Forest](misc/advent-of-code-2026/day-3-foggy-forest.md)
-  * [Day 4 - Perilous Pier](misc/advent-of-code-2026/day-4-perilous-pier.md)
+* [Self Portrait](art/self-portrait.md)
+* [Tommy Shelby](art/tommy-shelby.md)
+* [Pennywise](art/pennywise.md)
+* [The Blonde](art/the-blonde.md)
+* [The Brunette](art/the-brunette.md)
+* [Lil Peep](art/lil-peep.md)
+* [James Hatfield](art/james-hatfield.md)
+* [La Casa](art/la-casa.md)
+* [Joker](art/joker.md)
+* [Perl At The Sea](art/perl-at-the-sea.md)
