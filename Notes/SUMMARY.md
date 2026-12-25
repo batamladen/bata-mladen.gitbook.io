@@ -227,6 +227,7 @@
     * [Cloud Benefits](certificates/az-900/fundamental-cloud-concepts/cloud-benefits.md)
 * [SC-900](certificates/sc-900.md)
 * [SC-200](certificates/sc-200.md)
+* [Google PSOE](certificates/google-psoe.md)
 
 ## 🤖 MACHINE LEARNING
 
