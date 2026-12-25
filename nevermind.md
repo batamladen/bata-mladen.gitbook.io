@@ -1,5 +1,6 @@
 ---
 description: 25.12.2026
+hidden: true
 ---
 
 # Nevermind
